@@ -1,4 +1,4 @@
-# Ashan Atelie# Ashan Atelier
+# Ashan Atelier
 
 A website for a wedding dress rental business, built by a team of four.
 
